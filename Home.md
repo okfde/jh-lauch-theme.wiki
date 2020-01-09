@@ -22,7 +22,7 @@ Das Theme definiert mehrere Variablen, die im Backend im Theme-Customizer ersche
 
 **Revolving Claims**, eine Komma-separierte Liste mit Begiffen für die Startseite.
 
-**Support Title**, *Support Text*, *Support Link*, alles rund um den Freundeskreis. 
+**Support Title**, **Support Text**, **Support Link**, alles rund um den Freundeskreis. 
 
 Custom Theme Variablen sind in `inc/customizer.php` definiert. 
 
