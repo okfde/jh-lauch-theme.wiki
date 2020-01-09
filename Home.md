@@ -17,6 +17,15 @@ Die übergreifenden Taxonomien _Ort_ und _Jahr_ werden genutzt um Events und Vid
 
 Taxonomien werden definiert in `inc/taxonommies.php`
 
+## Custom Theme Variablen
+Das Theme definiert mehrere Variablen, die im Backend im Theme-Customizer erscheinen.
+
+**Revolving Claims**, eine Komma-separierte Liste mit Begiffen für die Startseite.
+
+**Support Title**, *Support Text*, *Support Link*, alles rund um den Freundeskreis. 
+
+Custom Theme Variablen sind in `inc/customizer.php` definiert. 
+
 ## Shortcodes
 
 Die Folgenden Shortcodes sind in `functions.php` definiert.
