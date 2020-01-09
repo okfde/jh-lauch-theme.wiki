@@ -61,3 +61,4 @@ Der Code liegt in `js/revolving-claims.js`
 ### VuePlayer
 Wird durch den `[vuevideo]` Shortcode aufgerufen und baut den Videoplayer zusammen.
 Die im Shortcode angegebenen Attribute werden als Parameter genutzt, um via dem `/retro_videos` Endpoint eine Liste aus Videos zusammenzustellen. 
+Der Code liegt in `js/vueplayer.js`
