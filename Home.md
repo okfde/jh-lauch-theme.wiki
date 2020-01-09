@@ -62,3 +62,6 @@ Der Code liegt in `js/revolving-claims.js`
 Wird durch den `[vuevideo]` Shortcode aufgerufen und baut den Videoplayer zusammen.
 Die im Shortcode angegebenen Attribute werden als Parameter genutzt, um via dem `/retro_videos` Endpoint eine Liste aus Videos zusammenzustellen. 
 Der Code liegt in `js/vueplayer.js`
+
+## Anderes JS
+Alles andere unabhängig von Wordpress befindet sich in `static-protoype/assets/js/main.js` und wird dann ins Theme kopiert. 
